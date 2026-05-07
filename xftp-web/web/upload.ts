@@ -65,7 +65,7 @@ export function initUpload(app: HTMLElement) {
   const errorMsg = document.getElementById('error-msg')!
   const retryBtn = document.getElementById('retry-btn')!
 
-  //“If the browser supports the native Web Share API, dynamically create and insert a Share button and store its reference; otherwise keep it null.”
+  //“ If the browser supports the native Web Share API, dynamically create and insert a Share button and store its reference; otherwise keep it null.”
   const shareBtn = typeof navigator.share === 'function'
     ? (() => {
         const btn = document.createElement('button')
