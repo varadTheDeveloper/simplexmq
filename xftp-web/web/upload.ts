@@ -127,7 +127,8 @@ export function initUpload(app: HTMLElement) {
     const ring = createProgressRing()
     progressContainer.innerHTML = ''
     progressContainer.appendChild(ring.canvas)
-//adds the visual progress ring to the page, decides whether encryption progress should be shown based on file size, reserves part of the progress bar for encryption work, and updates the UI status text accordingly.
+//adds the visual progress ring to the page, 
+// decides whether encryption progress should be shown based on file size, reserves part of the progress bar for encryption work, and updates the UI status text accordingly.
     const showEncrypt = file.size >= ENCRYPT_MIN_FILE_SIZE
     const encryptWeight = showEncrypt ? ENCRYPT_WEIGHT : 0
     statusText.textContent = showEncrypt
